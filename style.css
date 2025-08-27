@@ -1,0 +1,165 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.logo {
+    width: 150px;
+}
+
+body {
+    background-color: #0c152b;
+    font-family: sans-serif;
+}
+.overall {
+    padding: 0px 5rem;
+}
+.navbar-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 25px 0px;
+}
+ul {
+    display: flex;
+}
+ul li {
+    list-style: none;
+    margin: 0px 20px;
+}
+ul li a {
+    color: white;
+    text-decoration: none;
+}
+.main-container{
+    text-align: center;
+    color: white;
+}
+
+.main-container h1 {
+    margin: 30px 0px 30px 0px;
+}
+.container {
+    width: 100%;
+}
+.container-1 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 30px 0px;
+}
+.content-container {
+    width: 600px;
+    color: white;
+    font-size: large;
+}
+
+.content {
+    padding: 100px 3rem;
+    text-align: justify;
+}
+.project-box {
+    display: flex;
+    width: 100%;
+    height: 500px;
+    color: white;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 10px 0px 150px 0px;
+}
+.class-box{
+    width: 80%;
+    height: 600px;
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.046);
+    border-radius: 20px;
+}
+.class-box p {
+    margin: 20px 0px;
+}
+.date {
+    color: rgba(255, 255, 255, 0.591)
+}
+.mockup {
+    width: 100%;
+}
+.post-container{
+     display: flex;
+    width: 100%;
+    height: 500px;
+    color: white;
+    justify-content: space-between;  
+    gap: 10px;  
+}
+.post-box {
+    width: 80%;
+    height: 600px;
+    text-align: center;
+    background-color: rgba(255, 25, 255, 0.046);
+    border-radius: 20px;
+}
+.post-box p{
+    margin: 20px 0px;
+}
+
+.post-container img {
+    width: 100%;
+}
+/* Newsletter */
+
+.newsletter {
+  text-align: left; 
+  margin: 200px 0px 100px 0px;
+  color: white;
+  display: flex;align-items: center;
+}
+.newsletter p {
+    text-align: left;
+    color: white;
+    width: 500px;
+    margin-top: 20px;
+    margin-bottom: 2px;
+}
+.content-1 {
+  color: #29d6fd;
+}
+.subscribe-box {
+    width: 500px;
+    height: 45px;
+   display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(255, 25, 255, 0.034);
+  border-radius: 25px;
+  padding-right: 12px;
+}
+.subscribe-box input {
+  flex: 1;
+  padding: 0px 25px;
+  border: none;
+  color: white;
+  background-color: transparent;
+  font-weight: bold;
+}
+.subscribe-box button {
+  padding: 6px 20px;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(to right, #00c6ff, #0072ff);
+  color: black;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Footer */
+footer {
+ display: flex;
+ padding: 0px 5rem;
+ justify-content: space-between;
+ margin-top: 10px;
+ margin-bottom: 30px;
+ color: white;
+}
+hr {
+    margin-top: 0px;
+}
